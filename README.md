@@ -115,7 +115,14 @@ lingodeck-enade/
         ├── storyboards/
         └── wireframes/
 ```
+##  Creditos
 
+- ARIEL ANDRADE CRUZ
+- DANIEL SANTOS LIMA
+- HUGO REIS SANTANA
+- JOSE AGNALDO DOS SANTOS NETO
+- KAUAN GUTIERREZ SANTOS ESTACIO
+  
 ## 🔒 Privacidade e limitações
 
 - Os dados de progresso permanecem no navegador usado. Apagar os dados do site pode removê-los.
